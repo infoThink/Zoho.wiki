@@ -1,1 +1,1 @@
-Welcome to the Zoho wiki!
+Welcome to the Zoho wiki developed by infoThink Solutions Pty Ltd!
